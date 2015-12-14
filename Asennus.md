@@ -4,4 +4,4 @@ Kloonaa Git-repo osoitteesta https://github.com/ieaalto/CCProject.git. Suorita m
 
 Koska Google Trends lyö hanat kiinni melko äkkiä jos pyyntöjä tulee liikaa, mockidataa voi käyttää parametrilla --mock. 
 
-Suorituskyky on huono, joten melodioiden generoiminen vaati vähän kärsivällisyyttä. Pari minuuttia saattaa ottaa.
+Suorituskyky on huono, joten melodioiden generoiminen vaati vähän kärsivällisyyttä. Pari minuuttia saattaa ottaa. Generointia voi toki nopeuttaa vähentämällä sukupolvien määrää ja kokoa settings.py:ssä config-kansiossa.
