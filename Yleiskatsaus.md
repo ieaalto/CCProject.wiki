@@ -8,4 +8,5 @@ Risteytysfunktio leikkaa genotyypit satunnaisesta kohtaa ja liimaa ne yhteen. NÃ
 
 
 
+
    
